@@ -1,0 +1,6 @@
+source venv/bin/activate
+uvicorn main:app --reload
+
+
+cd /Users/lavkushkumardubey/Desktop/DSA_Face_Attendance && ./venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000 --reload
+open http://127.0.0.1:8000/ui/
